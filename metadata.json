@@ -1,0 +1,6 @@
+{
+  "name": "Apex Dirt 3D — MX & MTB",
+  "description": "A 3D motocross and downhill mountain biking game with sculpted berms, tabletop jumps, air tricks, and AI rivals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
